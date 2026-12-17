@@ -162,6 +162,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 ### Local LLM Deployment
 
 - [Minima](https://github.com/dmayboroda/minima) - On-premises RAG with configurable Docker containers. #opensource
+- [aipick.tech](https://aipick.tech) - Live LLM VRAM calculator (GQA/DeepSeek-MLA KV-cache & MoE tok/s), HuggingFace config inspector, and multi-provider API price radar with a zero-dependency CLI. [#opensource](https://github.com/VuBLA2025/can-i-run-llm)
 
 ## Agents
 
